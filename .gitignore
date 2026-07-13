@@ -6,6 +6,8 @@ dist/
 wheels/
 *.egg-info
 
+.vscode/
+
 # Virtual environments
 .venv
 # Created by https://www.toptal.com/developers/gitignore/api/python
@@ -184,3 +186,9 @@ poetry.toml
 pyrightconfig.json
 
 # End of https://www.toptal.com/developers/gitignore/api/python
+
+
+
+
+
+decoder_model.py
